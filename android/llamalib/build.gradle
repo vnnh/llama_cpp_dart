@@ -4,8 +4,8 @@ plugins {
 
 android {
     namespace 'io.github.netdur.llama_cpp_dart.llamalib'
-    compileSdk 34
-    ndkVersion "27.0.12077973"
+    compileSdk 36
+    ndkVersion "29.0.13846066"
 
     defaultConfig {
         minSdk 24

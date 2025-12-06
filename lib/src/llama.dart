@@ -213,9 +213,9 @@ class Llama {
     lib.llama_sampler_chain_add(
         _smpl, lib.llama_sampler_init_dist(samplerParams.seed));
 
-    if (samplerParams.softmax) {
-      lib.llama_sampler_chain_add(_smpl, lib.llama_sampler_init_softmax());
-    }
+    //if (samplerParams.softmax) {
+    //  lib.llama_sampler_chain_add(_smpl, lib.llama_sampler_init_softmax());
+    //}
 
     lib.llama_sampler_chain_add(
         _smpl, lib.llama_sampler_init_top_k(samplerParams.topK));

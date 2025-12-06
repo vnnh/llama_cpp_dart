@@ -134,7 +134,7 @@ class ContextParams {
     // contextParams.logits_all = logitsAll;
     contextParams.embeddings = embeddings;
     contextParams.offload_kqv = offloadKqv;
-    contextParams.flash_attn = flashAttn;
+    //contextParams.flash_attn = flashAttn;
     contextParams.no_perf = noPerfTimings;
 
     return contextParams;
